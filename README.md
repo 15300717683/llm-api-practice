@@ -11,7 +11,7 @@
    .\.venv\Scripts\Activate.ps1
    pip install openai python-dotenv ipykernel
    ```
-2. 在项目根目录创建 `.env` 文件，并填入以下配置（实际调试用的 API Key 已在 DeepSeek 平台删除，`.env` 不会随代码提交）：
+2. 在项目根目录创建 `.env` 文件，并填入以下配置（实际调试用的 API Key 已在 DeepSeek 平台删除）：
    ```env
    LLM_API_KEY=your_api_key_here
    LLM_BASE_URL=[https://api.deepseek.com](https://api.deepseek.com)
